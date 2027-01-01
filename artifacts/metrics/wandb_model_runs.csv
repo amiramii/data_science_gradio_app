@@ -1,0 +1,3 @@
+timestamp_utc,run_name,group,project,status,wandb_installed,api_key_present,message,payload_path
+2027-01-01T21:19:24+00:00,country-medal-et_log1p_leaf1,country-medal-regression,paris2024-member1-athletes,skipped_no_wandb_package,False,False,wandb package not installed: ModuleNotFoundError: No module named 'wandb',artifacts\wandb_payloads\country-medal-et_log1p_leaf1.json
+2027-01-01T21:52:19+00:00,entry-medal-hgb_schedule,entry-medal-likelihood,paris2024-member1-athletes,skipped_no_api_key,True,False,WANDB_API_KEY not found in environment or .env; saved local payload only,artifacts\wandb_payloads\entry-medal-hgb_schedule.json

@@ -1,0 +1,2 @@
+model,n_countries,n_features,target_sum,zero_medal_countries,cv_rmse_mean,cv_rmse_std,cv_mae_mean,cv_r2_mean,cv_spearman_mean,oof_rmse,oof_mae,oof_r2,oof_spearman,interval_80_half_width,interval_90_half_width,interval_80_oof_coverage,interval_90_oof_coverage
+et_log1p_leaf1,206,28,1043,114,5.940084768135964,3.7492280897650128,2.265709770343166,0.7250680652296355,0.8068563439566518,6.570154364735858,2.1555820126198326,0.7859328647905921,0.8132621757393194,2.2972756217504973,4.442026930460641,0.8009708737864077,0.8980582524271845

@@ -4,6 +4,12 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 from common import *
 import gradio as gr, plotly.express as px
+import medals_tab
+import global_tab
+import schedule_tab
+import results_tab
+import country_model_tab
+import medal_model_tab
 
 read=lambda p:pd.read_csv(p,low_memory=False)
 A=read(CLEAN/'athletes_cleaned.csv'); T=read(CLEAN/'teams_cleaned.csv')
@@ -79,12 +85,37 @@ with gr.Blocks(title='Paris 2024: athletes and teams') as demo:
             with gr.Row(): a1=gr.Plot(show_label=False); a2=gr.Plot(show_label=False)
             gr.Markdown('## Average profile of each group'); summary=gr.Dataframe(); rows=gr.Dataframe(label='Members',max_height=350)
             io=([gr.State(tag),grp,ctry],[a1,a2,summary,rows]); grp.change(clusters,*io); ctry.change(clusters,*io); demo.load(clusters,*io)
+    with gr.Tab('Competition Arena & Schedule'):
+        schedule_tab.build()
+    with gr.Tab('Results Explorer'):
+        results_tab.build()
+    with gr.Tab('Global analysis'):
+        global_tab.build()
+    
+    with gr.Tab('Medals'):
+        medals_tab.build()
+    with gr.Tab('Country Medal Predictor'):
+        country_model_tab.build()
+    with gr.Tab('Medal Likelihood'):
+        medal_model_tab.build()
     with gr.Tab('Models explained'):
         gr.Markdown('Clustering finds groups without known answers, so there is no accuracy score.')
         for tag,title in [('athlete','Athlete models (age, height, gender)'),('team','Team models (size, share of women, mean age, coaches)')]:
             gr.Markdown(f'## {title}\n\n'+explain(tag))
             gr.Dataframe(read(METRICS/f'{tag}_clustering.csv').round(3),label='All settings tried',max_height=350)
-
+        gr.Markdown(
+            '## Supervised models (new datasets)\n\n'
+            '### Country medal-count regressor (Model A)\n'
+            'Predicts total medals for each of the 206 participating NOCs from pre-competition delegation features '
+            '(athletes, teams, coaches and entered events). Extra Trees on log1p target; repeated 5-fold CV R² about 0.73, '
+            'out-of-fold R² about 0.79. No medal-derived features are used. See `notebooks/18_country_medal_model.ipynb` '
+            'and the **Country Medal Predictor** tab.\n\n'
+            '### Participant-event medal likelihood (Model B)\n'
+            'Binary model for 8,520 Person and Team entries (medal vs no medal) using pre-competition participation context '
+            'and planned schedule features only; event-grouped 5-fold CV (ROC-AUC about 0.75, PR-AUC about 0.32 against a '
+            '12.25% positive rate). Schedule features add only a small gain over the baseline. Post-event progression, rounds '
+            'and rest-day tables are excluded. See `notebooks/19_schedule_medal_model.ipynb` and the **Medal Likelihood** tab.'
+        )
 LAUNCH=dict(css=CSS,head=HEAD,theme=gr.themes.Soft(primary_hue='blue',neutral_hue='slate'))
 if __name__=='__main__':
     demo.launch(**LAUNCH)
