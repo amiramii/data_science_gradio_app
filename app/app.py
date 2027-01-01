@@ -4,6 +4,8 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 from common import *
 import gradio as gr, plotly.express as px
+import medals_tab
+import global_tab
 
 read=lambda p:pd.read_csv(p,low_memory=False)
 A=read(CLEAN/'athletes_cleaned.csv'); T=read(CLEAN/'teams_cleaned.csv')
@@ -79,12 +81,16 @@ with gr.Blocks(title='Paris 2024: athletes and teams') as demo:
             with gr.Row(): a1=gr.Plot(show_label=False); a2=gr.Plot(show_label=False)
             gr.Markdown('## Average profile of each group'); summary=gr.Dataframe(); rows=gr.Dataframe(label='Members',max_height=350)
             io=([gr.State(tag),grp,ctry],[a1,a2,summary,rows]); grp.change(clusters,*io); ctry.change(clusters,*io); demo.load(clusters,*io)
+    with gr.Tab('Global analysis'):
+        global_tab.build()
+    
+    with gr.Tab('Medals'):
+        medals_tab.build()
     with gr.Tab('Models explained'):
         gr.Markdown('Clustering finds groups without known answers, so there is no accuracy score.')
         for tag,title in [('athlete','Athlete models (age, height, gender)'),('team','Team models (size, share of women, mean age, coaches)')]:
             gr.Markdown(f'## {title}\n\n'+explain(tag))
             gr.Dataframe(read(METRICS/f'{tag}_clustering.csv').round(3),label='All settings tried',max_height=350)
-
 LAUNCH=dict(css=CSS,head=HEAD,theme=gr.themes.Soft(primary_hue='blue',neutral_hue='slate'))
 if __name__=='__main__':
     demo.launch(**LAUNCH)
