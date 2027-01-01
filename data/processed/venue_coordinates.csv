@@ -1,0 +1,36 @@
+venue,tag,city,country,latitude,longitude,source
+Aquatics Centre,aquatics-centre,Saint-Denis,France,48.9235964,2.3553876,OpenStreetMap Nominatim
+Bercy Arena,bercy-arena,Paris,France,48.8387085,2.3787666,OpenStreetMap Nominatim
+Bordeaux Stadium,bordeaux-stadium,Bordeaux,France,44.89722222,-0.56166667,Wikipedia (Stade Atlantique)
+Champ de Mars Arena,champ-de-mars-arena,Paris,France,48.853001,2.302726,Wikipedia (Grand Palais Ephemere)
+Château de Versailles,chateau-de-versailles,Versailles,France,48.8044252,2.1202853,OpenStreetMap Nominatim
+Chateauroux Shooting Centre,chateauroux-shooting-centre,Deols,France,46.8164221,1.7588578,OpenStreetMap Nominatim
+Eiffel Tower Stadium,eiffel-tower-stadium,Paris,France,48.855789,2.298278,LatLong.net (Champ de Mars)
+Elancourt Hill,elancourt-hill,Elancourt,France,48.7884719,1.9682478,OpenStreetMap Nominatim
+Geoffroy-Guichard Stadium,geoffroy-guichard-stadium,Saint-Etienne,France,45.4607567,4.3900932,OpenStreetMap Nominatim
+Grand Palais,grand-palais,Paris,France,48.8661614,2.3122229,OpenStreetMap Nominatim
+Hôtel de Ville,hotel-de-ville,Paris,France,48.8564263,2.3525276,OpenStreetMap Nominatim
+Invalides,invalides,Paris,France,48.8559537,2.3133431,OpenStreetMap Nominatim
+La Beaujoire Stadium,la-beaujoire-stadium,Nantes,France,47.256005,-1.5247552,OpenStreetMap Nominatim
+La Concorde,la-concorde,Paris,France,48.8655715,2.3212248,OpenStreetMap Nominatim
+Le Bourget Sport Climbing Venue,le-bourget-climbing-venue,Le Bourget,France,48.935708,2.419725,Tourisme93 venue page
+Golf National,le-golf-national,Guyancourt,France,48.7532,2.0755,Wikipedia (Le Golf National)
+Lyon Stadium,lyon-stadium,Decines-Charpieu,France,45.7653624,4.9820543,OpenStreetMap Nominatim
+Marseille Marina,marseille-marina,Marseille,France,43.2669324,5.3695895,OpenStreetMap Nominatim
+Marseille Stadium,marseille-stadium,Marseille,France,43.2698474,5.3959082,OpenStreetMap Nominatim
+Nice Stadium,nice-stadium,Nice,France,43.7051477,7.1926033,OpenStreetMap Nominatim
+North Paris Arena,north-paris-arena,Villepinte,France,48.970251,2.5211188,OpenStreetMap Nominatim
+Parc des Princes,parc-des-princes,Paris,France,48.8413634,2.2530693,OpenStreetMap Nominatim
+Paris La Defense Arena,paris-la-defense-arena,Nanterre,France,48.8956767,2.2296581,OpenStreetMap Nominatim
+Pierre Mauroy Stadium,pierre-mauroy-stadium,Villeneuve-d'Ascq,France,50.6119,3.1304,Wikipedia (Stade Pierre-Mauroy)
+Pont Alexandre III,pont-alexandre-iii,Paris,France,48.8634697,2.3135181,OpenStreetMap Nominatim
+Porte de La Chapelle Arena,porte-de-la-chapelle-arena,Paris,France,48.8995985,2.3607486,OpenStreetMap Nominatim
+Stade Roland-Garros,roland-garros-stadium,Paris,France,48.846869,2.2484179,OpenStreetMap Nominatim
+Saint-Quentin-en-Yvelines BMX Stadium,saint-quentin-en-yvelines-bmx-stadium,Montigny-le-Bretonneux,France,48.78631,2.03435,Mapcarta / OpenStreetMap
+Saint-Quentin-en-Yvelines Velodrome,saint-quentin-en-yvelines-velodrome,Montigny-le-Bretonneux,France,48.7880356,2.0349675,OpenStreetMap Nominatim
+South Paris Arena,south-paris-arena,Paris,France,48.8287212,2.2889813,OpenStreetMap Nominatim
+Stade de France,stade-de-france,Saint-Denis,France,48.9244726,2.3601325,OpenStreetMap Nominatim
+"Teahupo'o, Tahiti",teahupo-o-tahiti,Teahupo'o,French Polynesia,-17.8473895,-149.2682054,OpenStreetMap Nominatim
+Trocadéro,trocadero,Paris,France,48.8613484,2.289363,OpenStreetMap Nominatim
+Vaires-sur-Marne Nautical Stadium,vaires-sur-marne-nautical-stadium,Vaires-sur-Marne,France,48.8618266,2.6392659,OpenStreetMap Nominatim
+Yves-du-Manoir Stadium,yves-du-manoir-stadium,Colombes,France,48.9302845,2.2498802,OpenStreetMap Nominatim

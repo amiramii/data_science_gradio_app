@@ -1,0 +1,825 @@
+country_code,country,country_long,time_band,band_order,events,entries,medal_entries,medal_rate
+AIN,AIN,AIN,Morning,1,6,6,2,0.3333
+AIN,AIN,AIN,Afternoon,2,12,22,2,0.0909
+AIN,AIN,AIN,Evening,3,12,13,1,0.0769
+AIN,AIN,AIN,Night,4,0,0,0,
+AFG,Afghanistan,Afghanistan,Morning,1,0,0,0,
+AFG,Afghanistan,Afghanistan,Afternoon,2,2,3,0,0.0
+AFG,Afghanistan,Afghanistan,Evening,3,4,4,0,0.0
+AFG,Afghanistan,Afghanistan,Night,4,0,0,0,
+ALB,Albania,Albania,Morning,1,1,1,0,0.0
+ALB,Albania,Albania,Afternoon,2,2,2,1,0.5
+ALB,Albania,Albania,Evening,3,5,5,1,0.2
+ALB,Albania,Albania,Night,4,1,1,0,0.0
+ALG,Algeria,Algeria,Morning,1,5,5,0,0.0
+ALG,Algeria,Algeria,Afternoon,2,8,8,1,0.125
+ALG,Algeria,Algeria,Evening,3,25,29,1,0.0345
+ALG,Algeria,Algeria,Night,4,5,5,1,0.2
+ASA,American Samoa,American Samoa,Morning,1,0,0,0,
+ASA,American Samoa,American Samoa,Afternoon,2,0,0,0,
+ASA,American Samoa,American Samoa,Evening,3,2,2,0,0.0
+ASA,American Samoa,American Samoa,Night,4,0,0,0,
+AND,Andorra,Andorra,Morning,1,0,0,0,
+AND,Andorra,Andorra,Afternoon,2,1,1,0,0.0
+AND,Andorra,Andorra,Evening,3,3,3,0,0.0
+AND,Andorra,Andorra,Night,4,0,0,0,
+ANG,Angola,Angola,Morning,1,2,2,0,0.0
+ANG,Angola,Angola,Afternoon,2,4,4,0,0.0
+ANG,Angola,Angola,Evening,3,3,3,0,0.0
+ANG,Angola,Angola,Night,4,1,1,0,0.0
+ANT,Antigua and Barbuda,Antigua and Barbuda,Morning,1,0,0,0,
+ANT,Antigua and Barbuda,Antigua and Barbuda,Afternoon,2,1,1,0,0.0
+ANT,Antigua and Barbuda,Antigua and Barbuda,Evening,3,4,4,0,0.0
+ANT,Antigua and Barbuda,Antigua and Barbuda,Night,4,0,0,0,
+ARG,Argentina,Argentina,Morning,1,7,9,0,0.0
+ARG,Argentina,Argentina,Afternoon,2,21,26,2,0.0769
+ARG,Argentina,Argentina,Evening,3,20,21,1,0.0476
+ARG,Argentina,Argentina,Night,4,0,0,0,
+ARM,Armenia,Armenia,Morning,1,1,1,0,0.0
+ARM,Armenia,Armenia,Afternoon,2,5,5,1,0.2
+ARM,Armenia,Armenia,Evening,3,7,7,3,0.4286
+ARM,Armenia,Armenia,Night,4,2,2,0,0.0
+ARU,Aruba,Aruba,Morning,1,1,1,0,0.0
+ARU,Aruba,Aruba,Afternoon,2,2,2,0,0.0
+ARU,Aruba,Aruba,Evening,3,3,3,0,0.0
+ARU,Aruba,Aruba,Night,4,1,1,0,0.0
+AUS,Australia,Australia,Morning,1,31,53,4,0.0755
+AUS,Australia,Australia,Afternoon,2,62,83,15,0.1807
+AUS,Australia,Australia,Evening,3,110,169,28,0.1657
+AUS,Australia,Australia,Night,4,17,22,6,0.2727
+AUT,Austria,Austria,Morning,1,18,28,1,0.0357
+AUT,Austria,Austria,Afternoon,2,25,30,3,0.1
+AUT,Austria,Austria,Evening,3,31,31,1,0.0323
+AUT,Austria,Austria,Night,4,1,1,0,0.0
+AZE,Azerbaijan,Azerbaijan,Morning,1,5,5,0,0.0
+AZE,Azerbaijan,Azerbaijan,Afternoon,2,7,7,1,0.1429
+AZE,Azerbaijan,Azerbaijan,Evening,3,24,24,5,0.2083
+AZE,Azerbaijan,Azerbaijan,Night,4,6,6,1,0.1667
+BAH,Bahamas,Bahamas,Morning,1,0,0,0,
+BAH,Bahamas,Bahamas,Afternoon,2,0,0,0,
+BAH,Bahamas,Bahamas,Evening,3,12,16,0,0.0
+BAH,Bahamas,Bahamas,Night,4,1,1,0,0.0
+BRN,Bahrain,Bahrain,Morning,1,2,4,0,0.0
+BRN,Bahrain,Bahrain,Afternoon,2,1,1,1,1.0
+BRN,Bahrain,Bahrain,Evening,3,9,9,3,0.3333
+BRN,Bahrain,Bahrain,Night,4,1,1,0,0.0
+BAN,Bangladesh,Bangladesh,Morning,1,0,0,0,
+BAN,Bangladesh,Bangladesh,Afternoon,2,2,2,0,0.0
+BAN,Bangladesh,Bangladesh,Evening,3,2,2,0,0.0
+BAN,Bangladesh,Bangladesh,Night,4,1,1,0,0.0
+BAR,Barbados,Barbados,Morning,1,1,1,0,0.0
+BAR,Barbados,Barbados,Afternoon,2,0,0,0,
+BAR,Barbados,Barbados,Evening,3,2,2,0,0.0
+BAR,Barbados,Barbados,Night,4,1,1,0,0.0
+BEL,Belgium,Belgium,Morning,1,13,26,2,0.0769
+BEL,Belgium,Belgium,Afternoon,2,26,36,3,0.0833
+BEL,Belgium,Belgium,Evening,3,46,59,5,0.0847
+BEL,Belgium,Belgium,Night,4,3,3,0,0.0
+BIZ,Belize,Belize,Morning,1,0,0,0,
+BIZ,Belize,Belize,Afternoon,2,0,0,0,
+BIZ,Belize,Belize,Evening,3,1,1,0,0.0
+BIZ,Belize,Belize,Night,4,0,0,0,
+BEN,Benin,Benin,Morning,1,0,0,0,
+BEN,Benin,Benin,Afternoon,2,0,0,0,
+BEN,Benin,Benin,Evening,3,5,5,0,0.0
+BEN,Benin,Benin,Night,4,0,0,0,
+BER,Bermuda,Bermuda,Morning,1,3,4,0,0.0
+BER,Bermuda,Bermuda,Afternoon,2,1,1,0,0.0
+BER,Bermuda,Bermuda,Evening,3,3,3,0,0.0
+BER,Bermuda,Bermuda,Night,4,0,0,0,
+BHU,Bhutan,Bhutan,Morning,1,1,1,0,0.0
+BHU,Bhutan,Bhutan,Afternoon,2,1,1,0,0.0
+BHU,Bhutan,Bhutan,Evening,3,0,0,0,
+BHU,Bhutan,Bhutan,Night,4,1,1,0,0.0
+BOL,Bolivia,Bolivia,Morning,1,1,1,0,0.0
+BOL,Bolivia,Bolivia,Afternoon,2,0,0,0,
+BOL,Bolivia,Bolivia,Evening,3,3,3,0,0.0
+BOL,Bolivia,Bolivia,Night,4,0,0,0,
+BIH,Bosnia & Herzegovina,Bosnia and Herzegovina,Morning,1,0,0,0,
+BIH,Bosnia & Herzegovina,Bosnia and Herzegovina,Afternoon,2,0,0,0,
+BIH,Bosnia & Herzegovina,Bosnia and Herzegovina,Evening,3,6,6,0,0.0
+BIH,Bosnia & Herzegovina,Bosnia and Herzegovina,Night,4,0,0,0,
+BOT,Botswana,Botswana,Morning,1,0,0,0,
+BOT,Botswana,Botswana,Afternoon,2,0,0,0,
+BOT,Botswana,Botswana,Evening,3,9,13,2,0.1538
+BOT,Botswana,Botswana,Night,4,0,0,0,
+BRA,Brazil,Brazil,Morning,1,19,28,1,0.0357
+BRA,Brazil,Brazil,Afternoon,2,46,57,4,0.0702
+BRA,Brazil,Brazil,Evening,3,82,103,11,0.1068
+BRA,Brazil,Brazil,Night,4,15,22,4,0.1818
+BRU,Brunei Darussalam,Brunei Darussalam,Morning,1,0,0,0,
+BRU,Brunei Darussalam,Brunei Darussalam,Afternoon,2,0,0,0,
+BRU,Brunei Darussalam,Brunei Darussalam,Evening,3,3,3,0,0.0
+BRU,Brunei Darussalam,Brunei Darussalam,Night,4,0,0,0,
+BUL,Bulgaria,Bulgaria,Morning,1,6,6,0,0.0
+BUL,Bulgaria,Bulgaria,Afternoon,2,10,11,2,0.1818
+BUL,Bulgaria,Bulgaria,Evening,3,24,24,5,0.2083
+BUL,Bulgaria,Bulgaria,Night,4,3,3,0,0.0
+BUR,Burkina Faso,Burkina Faso,Morning,1,0,0,0,
+BUR,Burkina Faso,Burkina Faso,Afternoon,2,1,1,0,0.0
+BUR,Burkina Faso,Burkina Faso,Evening,3,7,7,0,0.0
+BUR,Burkina Faso,Burkina Faso,Night,4,0,0,0,
+BDI,Burundi,Burundi,Morning,1,0,0,0,
+BDI,Burundi,Burundi,Afternoon,2,0,0,0,
+BDI,Burundi,Burundi,Evening,3,7,8,0,0.0
+BDI,Burundi,Burundi,Night,4,0,0,0,
+CPV,Cabo Verde,Cabo Verde,Morning,1,1,1,0,0.0
+CPV,Cabo Verde,Cabo Verde,Afternoon,2,0,0,0,
+CPV,Cabo Verde,Cabo Verde,Evening,3,3,3,0,0.0
+CPV,Cabo Verde,Cabo Verde,Night,4,3,3,1,0.3333
+CAM,Cambodia,Cambodia,Morning,1,0,0,0,
+CAM,Cambodia,Cambodia,Afternoon,2,0,0,0,
+CAM,Cambodia,Cambodia,Evening,3,2,2,0,0.0
+CAM,Cambodia,Cambodia,Night,4,1,1,0,0.0
+CMR,Cameroon,Cameroon,Morning,1,0,0,0,
+CMR,Cameroon,Cameroon,Afternoon,2,1,1,0,0.0
+CMR,Cameroon,Cameroon,Evening,3,4,4,0,0.0
+CMR,Cameroon,Cameroon,Night,4,1,1,0,0.0
+CAN,Canada,Canada,Morning,1,20,29,2,0.069
+CAN,Canada,Canada,Afternoon,2,50,63,4,0.0635
+CAN,Canada,Canada,Evening,3,100,135,19,0.1407
+CAN,Canada,Canada,Night,4,11,15,2,0.1333
+CAY,Cayman Islands,Cayman Islands,Morning,1,0,0,0,
+CAY,Cayman Islands,Cayman Islands,Afternoon,2,1,1,0,0.0
+CAY,Cayman Islands,Cayman Islands,Evening,3,3,3,0,0.0
+CAY,Cayman Islands,Cayman Islands,Night,4,1,1,0,0.0
+CAF,Centr Afric Rep,Central African Republic,Morning,1,0,0,0,
+CAF,Centr Afric Rep,Central African Republic,Afternoon,2,0,0,0,
+CAF,Centr Afric Rep,Central African Republic,Evening,3,4,4,0,0.0
+CAF,Centr Afric Rep,Central African Republic,Night,4,0,0,0,
+CHA,Chad,Chad,Morning,1,1,1,0,0.0
+CHA,Chad,Chad,Afternoon,2,1,1,0,0.0
+CHA,Chad,Chad,Evening,3,1,1,0,0.0
+CHA,Chad,Chad,Night,4,0,0,0,
+CHI,Chile,Chile,Morning,1,6,9,0,0.0
+CHI,Chile,Chile,Afternoon,2,14,18,1,0.0556
+CHI,Chile,Chile,Evening,3,17,19,1,0.0526
+CHI,Chile,Chile,Night,4,1,1,0,0.0
+TPE,Chinese Taipei,Chinese Taipei,Morning,1,4,7,0,0.0
+TPE,Chinese Taipei,Chinese Taipei,Afternoon,2,20,29,4,0.1379
+TPE,Chinese Taipei,Chinese Taipei,Evening,3,20,20,1,0.05
+TPE,Chinese Taipei,Chinese Taipei,Night,4,5,5,2,0.4
+COL,Colombia,Colombia,Morning,1,9,12,0,0.0
+COL,Colombia,Colombia,Afternoon,2,17,22,3,0.1364
+COL,Colombia,Colombia,Evening,3,31,39,1,0.0256
+COL,Colombia,Colombia,Night,4,3,3,0,0.0
+COM,Comoros,Comoros,Morning,1,0,0,0,
+COM,Comoros,Comoros,Afternoon,2,0,0,0,
+COM,Comoros,Comoros,Evening,3,4,4,0,0.0
+COM,Comoros,Comoros,Night,4,1,1,0,0.0
+CGO,Congo,Congo,Morning,1,0,0,0,
+CGO,Congo,Congo,Afternoon,2,1,1,0,0.0
+CGO,Congo,Congo,Evening,3,3,3,0,0.0
+CGO,Congo,Congo,Night,4,0,0,0,
+COK,Cook Islands,Cook Islands,Morning,1,0,0,0,
+COK,Cook Islands,Cook Islands,Afternoon,2,0,0,0,
+COK,Cook Islands,Cook Islands,Evening,3,1,1,0,0.0
+COK,Cook Islands,Cook Islands,Night,4,0,0,0,
+CRC,Costa Rica,Costa Rica,Morning,1,0,0,0,
+CRC,Costa Rica,Costa Rica,Afternoon,2,1,1,0,0.0
+CRC,Costa Rica,Costa Rica,Evening,3,4,4,0,0.0
+CRC,Costa Rica,Costa Rica,Night,4,1,1,0,0.0
+CRO,Croatia,Croatia,Morning,1,5,7,1,0.1429
+CRO,Croatia,Croatia,Afternoon,2,18,21,3,0.1429
+CRO,Croatia,Croatia,Evening,3,18,19,3,0.1579
+CRO,Croatia,Croatia,Night,4,2,2,0,0.0
+CUB,Cuba,Cuba,Morning,1,6,7,0,0.0
+CUB,Cuba,Cuba,Afternoon,2,14,16,2,0.125
+CUB,Cuba,Cuba,Evening,3,28,33,5,0.1515
+CUB,Cuba,Cuba,Night,4,5,5,2,0.4
+CYP,Cyprus,Cyprus,Morning,1,0,0,0,
+CYP,Cyprus,Cyprus,Afternoon,2,8,8,1,0.125
+CYP,Cyprus,Cyprus,Evening,3,6,6,0,0.0
+CYP,Cyprus,Cyprus,Night,4,2,2,0,0.0
+CZE,Czechia,Czechia,Morning,1,16,20,0,0.0
+CZE,Czechia,Czechia,Afternoon,2,33,42,2,0.0476
+CZE,Czechia,Czechia,Evening,3,42,52,3,0.0577
+CZE,Czechia,Czechia,Night,4,5,7,0,0.0
+CIV,Côte d'Ivoire,Côte d'Ivoire,Morning,1,0,0,0,
+CIV,Côte d'Ivoire,Côte d'Ivoire,Afternoon,2,0,0,0,
+CIV,Côte d'Ivoire,Côte d'Ivoire,Evening,3,10,13,1,0.0769
+CIV,Côte d'Ivoire,Côte d'Ivoire,Night,4,1,1,0,0.0
+PRK,DPR Korea,Democratic People's Republic of Korea,Morning,1,2,2,1,0.5
+PRK,DPR Korea,Democratic People's Republic of Korea,Afternoon,2,5,5,2,0.4
+PRK,DPR Korea,Democratic People's Republic of Korea,Evening,3,4,4,2,0.5
+PRK,DPR Korea,Democratic People's Republic of Korea,Night,4,2,2,1,0.5
+TLS,Timor-Leste,Democratic Republic of Timor-Leste,Morning,1,0,0,0,
+TLS,Timor-Leste,Democratic Republic of Timor-Leste,Afternoon,2,0,0,0,
+TLS,Timor-Leste,Democratic Republic of Timor-Leste,Evening,3,4,4,0,0.0
+TLS,Timor-Leste,Democratic Republic of Timor-Leste,Night,4,0,0,0,
+COD,DR Congo,Democratic Republic of the Congo,Morning,1,0,0,0,
+COD,DR Congo,Democratic Republic of the Congo,Afternoon,2,0,0,0,
+COD,DR Congo,Democratic Republic of the Congo,Evening,3,5,5,0,0.0
+COD,DR Congo,Democratic Republic of the Congo,Night,4,1,1,0,0.0
+DEN,Denmark,Denmark,Morning,1,15,24,1,0.0417
+DEN,Denmark,Denmark,Afternoon,2,27,35,5,0.1429
+DEN,Denmark,Denmark,Evening,3,20,20,3,0.15
+DEN,Denmark,Denmark,Night,4,0,0,0,
+DJI,Djibouti,Djibouti,Morning,1,1,1,0,0.0
+DJI,Djibouti,Djibouti,Afternoon,2,0,0,0,
+DJI,Djibouti,Djibouti,Evening,3,5,6,0,0.0
+DJI,Djibouti,Djibouti,Night,4,0,0,0,
+DMA,Dominica,Dominica,Morning,1,0,0,0,
+DMA,Dominica,Dominica,Afternoon,2,0,0,0,
+DMA,Dominica,Dominica,Evening,3,4,4,1,0.25
+DMA,Dominica,Dominica,Night,4,0,0,0,
+DOM,Dominican Republic,Dominican Republic,Morning,1,2,2,0,0.0
+DOM,Dominican Republic,Dominican Republic,Afternoon,2,6,7,0,0.0
+DOM,Dominican Republic,Dominican Republic,Evening,3,13,14,1,0.0714
+DOM,Dominican Republic,Dominican Republic,Night,4,4,4,2,0.5
+ECU,Ecuador,Ecuador,Morning,1,10,17,2,0.1176
+ECU,Ecuador,Ecuador,Afternoon,2,6,8,1,0.125
+ECU,Ecuador,Ecuador,Evening,3,15,17,2,0.1176
+ECU,Ecuador,Ecuador,Night,4,2,2,0,0.0
+EGY,Egypt,Egypt,Morning,1,7,9,0,0.0
+EGY,Egypt,Egypt,Afternoon,2,32,38,1,0.0263
+EGY,Egypt,Egypt,Evening,3,39,48,1,0.0208
+EGY,Egypt,Egypt,Night,4,5,9,1,0.1111
+ESA,El Salvador,El Salvador,Morning,1,1,1,0,0.0
+ESA,El Salvador,El Salvador,Afternoon,2,4,4,0,0.0
+ESA,El Salvador,El Salvador,Evening,3,2,2,0,0.0
+ESA,El Salvador,El Salvador,Night,4,2,2,0,0.0
+GEQ,Equatorial Guinea,Equatorial Guinea,Morning,1,0,0,0,
+GEQ,Equatorial Guinea,Equatorial Guinea,Afternoon,2,0,0,0,
+GEQ,Equatorial Guinea,Equatorial Guinea,Evening,3,3,3,0,0.0
+GEQ,Equatorial Guinea,Equatorial Guinea,Night,4,0,0,0,
+ERI,Eritrea,Eritrea,Morning,1,3,5,0,0.0
+ERI,Eritrea,Eritrea,Afternoon,2,1,1,0,0.0
+ERI,Eritrea,Eritrea,Evening,3,5,6,0,0.0
+ERI,Eritrea,Eritrea,Night,4,0,0,0,
+EST,Estonia,Estonia,Morning,1,4,4,0,0.0
+EST,Estonia,Estonia,Afternoon,2,6,6,0,0.0
+EST,Estonia,Estonia,Evening,3,11,13,0,0.0
+EST,Estonia,Estonia,Night,4,0,0,0,
+SWZ,Eswatini,Eswatini,Morning,1,0,0,0,
+SWZ,Eswatini,Eswatini,Afternoon,2,0,0,0,
+SWZ,Eswatini,Eswatini,Evening,3,3,3,0,0.0
+SWZ,Eswatini,Eswatini,Night,4,0,0,0,
+ETH,Ethiopia,Ethiopia,Morning,1,3,7,2,0.2857
+ETH,Ethiopia,Ethiopia,Afternoon,2,0,0,0,
+ETH,Ethiopia,Ethiopia,Evening,3,10,27,2,0.0741
+ETH,Ethiopia,Ethiopia,Night,4,0,0,0,
+FSM,Micronesia,Federated States of Micronesia,Morning,1,0,0,0,
+FSM,Micronesia,Federated States of Micronesia,Afternoon,2,0,0,0,
+FSM,Micronesia,Federated States of Micronesia,Evening,3,3,3,0,0.0
+FSM,Micronesia,Federated States of Micronesia,Night,4,0,0,0,
+FIJ,Fiji,Fiji,Morning,1,0,0,0,
+FIJ,Fiji,Fiji,Afternoon,2,3,3,0,0.0
+FIJ,Fiji,Fiji,Evening,3,8,8,1,0.125
+FIJ,Fiji,Fiji,Night,4,0,0,0,
+FIN,Finland,Finland,Morning,1,7,11,0,0.0
+FIN,Finland,Finland,Afternoon,2,14,15,0,0.0
+FIN,Finland,Finland,Evening,3,24,30,0,0.0
+FIN,Finland,Finland,Night,4,1,1,0,0.0
+FRA,France,France,Morning,1,33,60,6,0.1
+FRA,France,France,Afternoon,2,76,108,14,0.1296
+FRA,France,France,Evening,3,133,187,36,0.1925
+FRA,France,France,Night,4,17,26,8,0.3077
+GAB,Gabon,Gabon,Morning,1,0,0,0,
+GAB,Gabon,Gabon,Afternoon,2,0,0,0,
+GAB,Gabon,Gabon,Evening,3,5,5,0,0.0
+GAB,Gabon,Gabon,Night,4,0,0,0,
+GAM,Gambia,Gambia,Morning,1,0,0,0,
+GAM,Gambia,Gambia,Afternoon,2,0,0,0,
+GAM,Gambia,Gambia,Evening,3,8,8,0,0.0
+GAM,Gambia,Gambia,Night,4,0,0,0,
+GEO,Georgia,Georgia,Morning,1,2,2,0,0.0
+GEO,Georgia,Georgia,Afternoon,2,5,5,1,0.2
+GEO,Georgia,Georgia,Evening,3,21,21,5,0.2381
+GEO,Georgia,Georgia,Night,4,2,2,1,0.5
+GER,Germany,Germany,Morning,1,35,59,8,0.1356
+GER,Germany,Germany,Afternoon,2,68,101,10,0.099
+GER,Germany,Germany,Evening,3,104,142,12,0.0845
+GER,Germany,Germany,Night,4,9,10,3,0.3
+GHA,Ghana,Ghana,Morning,1,0,0,0,
+GHA,Ghana,Ghana,Afternoon,2,0,0,0,
+GHA,Ghana,Ghana,Evening,3,4,5,0,0.0
+GHA,Ghana,Ghana,Night,4,1,1,0,0.0
+GBR,Great Britain,Great Britain,Morning,1,33,50,17,0.34
+GBR,Great Britain,Great Britain,Afternoon,2,53,79,19,0.2405
+GBR,Great Britain,Great Britain,Evening,3,94,137,28,0.2044
+GBR,Great Britain,Great Britain,Night,4,8,9,1,0.1111
+GRE,Greece,Greece,Morning,1,8,8,0,0.0
+GRE,Greece,Greece,Afternoon,2,16,19,3,0.1579
+GRE,Greece,Greece,Evening,3,30,38,5,0.1316
+GRE,Greece,Greece,Night,4,1,1,0,0.0
+GRN,Grenada,Grenada,Morning,1,0,0,0,
+GRN,Grenada,Grenada,Afternoon,2,0,0,0,
+GRN,Grenada,Grenada,Evening,3,6,6,2,0.3333
+GRN,Grenada,Grenada,Night,4,0,0,0,
+GUM,Guam,Guam,Morning,1,1,1,0,0.0
+GUM,Guam,Guam,Afternoon,2,2,2,0,0.0
+GUM,Guam,Guam,Evening,3,6,6,0,0.0
+GUM,Guam,Guam,Night,4,0,0,0,
+GUA,Guatemala,Guatemala,Morning,1,2,3,0,0.0
+GUA,Guatemala,Guatemala,Afternoon,2,6,7,2,0.2857
+GUA,Guatemala,Guatemala,Evening,3,6,6,0,0.0
+GUA,Guatemala,Guatemala,Night,4,0,0,0,
+GUI,Guinea,Guinea,Morning,1,0,0,0,
+GUI,Guinea,Guinea,Afternoon,2,1,1,0,0.0
+GUI,Guinea,Guinea,Evening,3,6,6,0,0.0
+GUI,Guinea,Guinea,Night,4,0,0,0,
+GBS,Guinea-Bissau,Guinea-Bissau,Morning,1,0,0,0,
+GBS,Guinea-Bissau,Guinea-Bissau,Afternoon,2,0,0,0,
+GBS,Guinea-Bissau,Guinea-Bissau,Evening,3,6,6,0,0.0
+GBS,Guinea-Bissau,Guinea-Bissau,Night,4,0,0,0,
+GUY,Guyana,Guyana,Morning,1,0,0,0,
+GUY,Guyana,Guyana,Afternoon,2,1,1,0,0.0
+GUY,Guyana,Guyana,Evening,3,4,4,0,0.0
+GUY,Guyana,Guyana,Night,4,0,0,0,
+HAI,Haiti,Haiti,Morning,1,0,0,0,
+HAI,Haiti,Haiti,Afternoon,2,0,0,0,
+HAI,Haiti,Haiti,Evening,3,5,5,0,0.0
+HAI,Haiti,Haiti,Night,4,1,1,0,0.0
+HON,Honduras,Honduras,Morning,1,0,0,0,
+HON,Honduras,Honduras,Afternoon,2,0,0,0,
+HON,Honduras,Honduras,Evening,3,3,3,0,0.0
+HON,Honduras,Honduras,Night,4,1,1,0,0.0
+HKG,"Hong Kong, China","Hong Kong, China",Morning,1,4,4,0,0.0
+HKG,"Hong Kong, China","Hong Kong, China",Afternoon,2,13,14,0,0.0
+HKG,"Hong Kong, China","Hong Kong, China",Evening,3,12,12,3,0.25
+HKG,"Hong Kong, China","Hong Kong, China",Night,4,3,3,1,0.3333
+HUN,Hungary,Hungary,Morning,1,15,21,3,0.1429
+HUN,Hungary,Hungary,Afternoon,2,31,41,8,0.1951
+HUN,Hungary,Hungary,Evening,3,56,73,8,0.1096
+HUN,Hungary,Hungary,Night,4,7,9,0,0.0
+ISL,Iceland,Iceland,Morning,1,1,1,0,0.0
+ISL,Iceland,Iceland,Afternoon,2,1,1,0,0.0
+ISL,Iceland,Iceland,Evening,3,4,4,0,0.0
+ISL,Iceland,Iceland,Night,4,1,1,0,0.0
+IND,India,India,Morning,1,16,28,2,0.0714
+IND,India,India,Afternoon,2,22,33,1,0.0303
+IND,India,India,Evening,3,28,31,3,0.0968
+IND,India,India,Night,4,3,3,0,0.0
+INA,Indonesia,Indonesia,Morning,1,4,4,1,0.25
+INA,Indonesia,Indonesia,Afternoon,2,11,16,1,0.0625
+INA,Indonesia,Indonesia,Evening,3,7,7,1,0.1429
+INA,Indonesia,Indonesia,Night,4,1,1,0,0.0
+IRQ,Iraq,Iraq,Morning,1,0,0,0,
+IRQ,Iraq,Iraq,Afternoon,2,0,0,0,
+IRQ,Iraq,Iraq,Evening,3,5,5,0,0.0
+IRQ,Iraq,Iraq,Night,4,0,0,0,
+IRL,Ireland,Ireland,Morning,1,14,19,1,0.0526
+IRL,Ireland,Ireland,Afternoon,2,14,17,1,0.0588
+IRL,Ireland,Ireland,Evening,3,41,48,4,0.0833
+IRL,Ireland,Ireland,Night,4,6,6,1,0.1667
+IRI,IR Iran,Islamic Republic of Iran,Morning,1,4,5,0,0.0
+IRI,IR Iran,Islamic Republic of Iran,Afternoon,2,13,14,2,0.1429
+IRI,IR Iran,Islamic Republic of Iran,Evening,3,19,21,10,0.4762
+IRI,IR Iran,Islamic Republic of Iran,Night,4,1,1,0,0.0
+ISR,Israel,Israel,Morning,1,7,12,0,0.0
+ISR,Israel,Israel,Afternoon,2,18,18,4,0.2222
+ISR,Israel,Israel,Evening,3,33,37,3,0.0811
+ISR,Israel,Israel,Night,4,5,5,0,0.0
+ITA,Italy,Italy,Morning,1,29,47,3,0.0638
+ITA,Italy,Italy,Afternoon,2,58,97,16,0.1649
+ITA,Italy,Italy,Evening,3,112,158,20,0.1266
+ITA,Italy,Italy,Night,4,14,20,1,0.05
+JAM,Jamaica,Jamaica,Morning,1,0,0,0,
+JAM,Jamaica,Jamaica,Afternoon,2,1,1,0,0.0
+JAM,Jamaica,Jamaica,Evening,3,30,59,6,0.1017
+JAM,Jamaica,Jamaica,Night,4,0,0,0,
+JPN,Japan,Japan,Morning,1,22,37,4,0.1081
+JPN,Japan,Japan,Afternoon,2,50,68,9,0.1324
+JPN,Japan,Japan,Evening,3,113,159,31,0.195
+JPN,Japan,Japan,Night,4,8,15,1,0.0667
+JOR,Jordan,Jordan,Morning,1,1,1,0,0.0
+JOR,Jordan,Jordan,Afternoon,2,1,1,0,0.0
+JOR,Jordan,Jordan,Evening,3,6,6,1,0.1667
+JOR,Jordan,Jordan,Night,4,3,3,0,0.0
+KAZ,Kazakhstan,Kazakhstan,Morning,1,11,16,1,0.0625
+KAZ,Kazakhstan,Kazakhstan,Afternoon,2,24,28,0,0.0
+KAZ,Kazakhstan,Kazakhstan,Evening,3,38,40,5,0.125
+KAZ,Kazakhstan,Kazakhstan,Night,4,8,10,1,0.1
+KEN,Kenya,Kenya,Morning,1,3,7,2,0.2857
+KEN,Kenya,Kenya,Afternoon,2,1,1,0,0.0
+KEN,Kenya,Kenya,Evening,3,20,40,9,0.225
+KEN,Kenya,Kenya,Night,4,0,0,0,
+KIR,Kiribati,Kiribati,Morning,1,0,0,0,
+KIR,Kiribati,Kiribati,Afternoon,2,1,1,0,0.0
+KIR,Kiribati,Kiribati,Evening,3,2,2,0,0.0
+KIR,Kiribati,Kiribati,Night,4,0,0,0,
+KOS,Kosovo,Kosovo,Morning,1,0,0,0,
+KOS,Kosovo,Kosovo,Afternoon,2,0,0,0,
+KOS,Kosovo,Kosovo,Evening,3,7,7,2,0.2857
+KOS,Kosovo,Kosovo,Night,4,2,2,0,0.0
+KUW,Kuwait,Kuwait,Morning,1,1,1,0,0.0
+KUW,Kuwait,Kuwait,Afternoon,2,3,3,0,0.0
+KUW,Kuwait,Kuwait,Evening,3,4,4,0,0.0
+KUW,Kuwait,Kuwait,Night,4,1,1,0,0.0
+KGZ,Kyrgyzstan,Kyrgyzstan,Morning,1,1,1,0,0.0
+KGZ,Kyrgyzstan,Kyrgyzstan,Afternoon,2,2,2,0,0.0
+KGZ,Kyrgyzstan,Kyrgyzstan,Evening,3,13,13,6,0.4615
+KGZ,Kyrgyzstan,Kyrgyzstan,Night,4,1,1,0,0.0
+LAO,Lao PDR,Lao People's Democratic Republic,Morning,1,0,0,0,
+LAO,Lao PDR,Lao People's Democratic Republic,Afternoon,2,1,1,0,0.0
+LAO,Lao PDR,Lao People's Democratic Republic,Evening,3,3,3,0,0.0
+LAO,Lao PDR,Lao People's Democratic Republic,Night,4,0,0,0,
+LAT,Latvia,Latvia,Morning,1,5,5,0,0.0
+LAT,Latvia,Latvia,Afternoon,2,6,6,0,0.0
+LAT,Latvia,Latvia,Evening,3,11,13,0,0.0
+LAT,Latvia,Latvia,Night,4,3,3,0,0.0
+LBN,Lebanon,Lebanon,Morning,1,0,0,0,
+LBN,Lebanon,Lebanon,Afternoon,2,4,5,0,0.0
+LBN,Lebanon,Lebanon,Evening,3,3,3,0,0.0
+LBN,Lebanon,Lebanon,Night,4,2,2,0,0.0
+LES,Lesotho,Lesotho,Morning,1,2,2,0,0.0
+LES,Lesotho,Lesotho,Afternoon,2,0,0,0,
+LES,Lesotho,Lesotho,Evening,3,1,1,0,0.0
+LES,Lesotho,Lesotho,Night,4,0,0,0,
+LBR,Liberia,Liberia,Morning,1,0,0,0,
+LBR,Liberia,Liberia,Afternoon,2,0,0,0,
+LBR,Liberia,Liberia,Evening,3,5,6,0,0.0
+LBR,Liberia,Liberia,Night,4,0,0,0,
+LBA,Libya,Libya,Morning,1,3,3,0,0.0
+LBA,Libya,Libya,Afternoon,2,0,0,0,
+LBA,Libya,Libya,Evening,3,2,2,0,0.0
+LBA,Libya,Libya,Night,4,1,1,0,0.0
+LIE,Liechtenstein,Liechtenstein,Morning,1,0,0,0,
+LIE,Liechtenstein,Liechtenstein,Afternoon,2,1,1,0,0.0
+LIE,Liechtenstein,Liechtenstein,Evening,3,0,0,0,
+LIE,Liechtenstein,Liechtenstein,Night,4,0,0,0,
+LTU,Lithuania,Lithuania,Morning,1,7,7,1,0.1429
+LTU,Lithuania,Lithuania,Afternoon,2,9,10,0,0.0
+LTU,Lithuania,Lithuania,Evening,3,18,22,2,0.0909
+LTU,Lithuania,Lithuania,Night,4,5,5,1,0.2
+LUX,Luxembourg,Luxembourg,Morning,1,3,3,0,0.0
+LUX,Luxembourg,Luxembourg,Afternoon,2,4,5,0,0.0
+LUX,Luxembourg,Luxembourg,Evening,3,4,4,0,0.0
+LUX,Luxembourg,Luxembourg,Night,4,1,1,0,0.0
+MAD,Madagascar,Madagascar,Morning,1,0,0,0,
+MAD,Madagascar,Madagascar,Afternoon,2,1,1,0,0.0
+MAD,Madagascar,Madagascar,Evening,3,6,6,0,0.0
+MAD,Madagascar,Madagascar,Night,4,0,0,0,
+MAW,Malawi,Malawi,Morning,1,0,0,0,
+MAW,Malawi,Malawi,Afternoon,2,0,0,0,
+MAW,Malawi,Malawi,Evening,3,3,3,0,0.0
+MAW,Malawi,Malawi,Night,4,0,0,0,
+MAS,Malaysia,Malaysia,Morning,1,4,4,0,0.0
+MAS,Malaysia,Malaysia,Afternoon,2,13,16,2,0.125
+MAS,Malaysia,Malaysia,Evening,3,6,7,0,0.0
+MAS,Malaysia,Malaysia,Night,4,0,0,0,
+MDV,Maldives,Maldives,Morning,1,1,1,0,0.0
+MDV,Maldives,Maldives,Afternoon,2,1,1,0,0.0
+MDV,Maldives,Maldives,Evening,3,3,3,0,0.0
+MDV,Maldives,Maldives,Night,4,0,0,0,
+MLI,Mali,Mali,Morning,1,0,0,0,
+MLI,Mali,Mali,Afternoon,2,0,0,0,
+MLI,Mali,Mali,Evening,3,5,5,0,0.0
+MLI,Mali,Mali,Night,4,1,1,0,0.0
+MLT,Malta,Malta,Morning,1,0,0,0,
+MLT,Malta,Malta,Afternoon,2,1,1,0,0.0
+MLT,Malta,Malta,Evening,3,4,4,0,0.0
+MLT,Malta,Malta,Night,4,0,0,0,
+MHL,Marshall Islands,Marshall Islands,Morning,1,0,0,0,
+MHL,Marshall Islands,Marshall Islands,Afternoon,2,1,1,0,0.0
+MHL,Marshall Islands,Marshall Islands,Evening,3,3,3,0,0.0
+MHL,Marshall Islands,Marshall Islands,Night,4,0,0,0,
+MTN,Mauritania,Mauritania,Morning,1,0,0,0,
+MTN,Mauritania,Mauritania,Afternoon,2,0,0,0,
+MTN,Mauritania,Mauritania,Evening,3,2,2,0,0.0
+MTN,Mauritania,Mauritania,Night,4,0,0,0,
+MRI,Mauritius,Mauritius,Morning,1,4,4,0,0.0
+MRI,Mauritius,Mauritius,Afternoon,2,5,5,0,0.0
+MRI,Mauritius,Mauritius,Evening,3,3,3,0,0.0
+MRI,Mauritius,Mauritius,Night,4,1,1,0,0.0
+MEX,Mexico,Mexico,Morning,1,20,31,1,0.0323
+MEX,Mexico,Mexico,Afternoon,2,30,42,1,0.0238
+MEX,Mexico,Mexico,Evening,3,29,33,3,0.0909
+MEX,Mexico,Mexico,Night,4,5,5,0,0.0
+MON,Monaco,Monaco,Morning,1,2,2,0,0.0
+MON,Monaco,Monaco,Afternoon,2,1,1,0,0.0
+MON,Monaco,Monaco,Evening,3,3,3,0,0.0
+MON,Monaco,Monaco,Night,4,0,0,0,
+MGL,Mongolia,Mongolia,Morning,1,9,10,0,0.0
+MGL,Mongolia,Mongolia,Afternoon,2,6,6,0,0.0
+MGL,Mongolia,Mongolia,Evening,3,20,20,1,0.05
+MGL,Mongolia,Mongolia,Night,4,2,2,0,0.0
+MNE,Montenegro,Montenegro,Morning,1,0,0,0,
+MNE,Montenegro,Montenegro,Afternoon,2,3,3,0,0.0
+MNE,Montenegro,Montenegro,Evening,3,3,3,0,0.0
+MNE,Montenegro,Montenegro,Night,4,1,1,0,0.0
+MAR,Morocco,Morocco,Morning,1,7,11,0,0.0
+MAR,Morocco,Morocco,Afternoon,2,4,4,0,0.0
+MAR,Morocco,Morocco,Evening,3,22,24,2,0.0833
+MAR,Morocco,Morocco,Night,4,5,5,0,0.0
+MOZ,Mozambique,Mozambique,Morning,1,0,0,0,
+MOZ,Mozambique,Mozambique,Afternoon,2,1,1,0,0.0
+MOZ,Mozambique,Mozambique,Evening,3,5,5,0,0.0
+MOZ,Mozambique,Mozambique,Night,4,1,1,0,0.0
+MYA,Myanmar,Myanmar,Morning,1,1,1,0,0.0
+MYA,Myanmar,Myanmar,Afternoon,2,0,0,0,
+MYA,Myanmar,Myanmar,Evening,3,0,0,0,
+MYA,Myanmar,Myanmar,Night,4,1,1,0,0.0
+NAM,Namibia,Namibia,Morning,1,2,2,0,0.0
+NAM,Namibia,Namibia,Afternoon,2,2,2,0,0.0
+NAM,Namibia,Namibia,Evening,3,0,0,0,
+NAM,Namibia,Namibia,Night,4,0,0,0,
+NRU,Nauru,Nauru,Morning,1,0,0,0,
+NRU,Nauru,Nauru,Afternoon,2,0,0,0,
+NRU,Nauru,Nauru,Evening,3,1,1,0,0.0
+NRU,Nauru,Nauru,Night,4,0,0,0,
+NEP,Nepal,Nepal,Morning,1,2,2,0,0.0
+NEP,Nepal,Nepal,Afternoon,2,2,2,0,0.0
+NEP,Nepal,Nepal,Evening,3,2,2,0,0.0
+NEP,Nepal,Nepal,Night,4,1,1,0,0.0
+NED,Netherlands,Netherlands,Morning,1,19,29,9,0.3103
+NED,Netherlands,Netherlands,Afternoon,2,38,53,9,0.1698
+NED,Netherlands,Netherlands,Evening,3,72,95,14,0.1474
+NED,Netherlands,Netherlands,Night,4,8,10,2,0.2
+NZL,New Zealand,New Zealand,Morning,1,16,20,5,0.25
+NZL,New Zealand,New Zealand,Afternoon,2,35,41,8,0.1951
+NZL,New Zealand,New Zealand,Evening,3,49,55,7,0.1273
+NZL,New Zealand,New Zealand,Night,4,4,4,0,0.0
+NCA,Nicaragua,Nicaragua,Morning,1,2,2,0,0.0
+NCA,Nicaragua,Nicaragua,Afternoon,2,0,0,0,
+NCA,Nicaragua,Nicaragua,Evening,3,4,4,0,0.0
+NCA,Nicaragua,Nicaragua,Night,4,1,1,0,0.0
+NIG,Niger,Niger,Morning,1,0,0,0,
+NIG,Niger,Niger,Afternoon,2,0,0,0,
+NIG,Niger,Niger,Evening,3,7,7,0,0.0
+NIG,Niger,Niger,Night,4,0,0,0,
+NGR,Nigeria,Nigeria,Morning,1,0,0,0,
+NGR,Nigeria,Nigeria,Afternoon,2,10,13,0,0.0
+NGR,Nigeria,Nigeria,Evening,3,30,38,0,0.0
+NGR,Nigeria,Nigeria,Night,4,2,2,0,0.0
+MKD,North Macedonia,North Macedonia,Morning,1,2,2,0,0.0
+MKD,North Macedonia,North Macedonia,Afternoon,2,0,0,0,
+MKD,North Macedonia,North Macedonia,Evening,3,4,4,0,0.0
+MKD,North Macedonia,North Macedonia,Night,4,0,0,0,
+NOR,Norway,Norway,Morning,1,16,26,0,0.0
+NOR,Norway,Norway,Afternoon,2,20,23,3,0.1304
+NOR,Norway,Norway,Evening,3,21,29,4,0.1379
+NOR,Norway,Norway,Night,4,3,3,1,0.3333
+OMA,Oman,Oman,Morning,1,0,0,0,
+OMA,Oman,Oman,Afternoon,2,1,1,0,0.0
+OMA,Oman,Oman,Evening,3,2,2,0,0.0
+OMA,Oman,Oman,Night,4,1,1,0,0.0
+PAK,Pakistan,Pakistan,Morning,1,4,4,0,0.0
+PAK,Pakistan,Pakistan,Afternoon,2,1,1,0,0.0
+PAK,Pakistan,Pakistan,Evening,3,4,4,1,0.25
+PAK,Pakistan,Pakistan,Night,4,0,0,0,
+PLW,Palau,Palau,Morning,1,0,0,0,
+PLW,Palau,Palau,Afternoon,2,0,0,0,
+PLW,Palau,Palau,Evening,3,3,3,0,0.0
+PLW,Palau,Palau,Night,4,0,0,0,
+PLE,Palestine,Palestine,Morning,1,0,0,0,
+PLE,Palestine,Palestine,Afternoon,2,1,1,0,0.0
+PLE,Palestine,Palestine,Evening,3,7,7,0,0.0
+PLE,Palestine,Palestine,Night,4,0,0,0,
+PAN,Panama,Panama,Morning,1,1,1,0,0.0
+PAN,Panama,Panama,Afternoon,2,0,0,0,
+PAN,Panama,Panama,Evening,3,4,4,0,0.0
+PAN,Panama,Panama,Night,4,2,2,1,0.5
+PNG,Papua New Guinea,Papua New Guinea,Morning,1,0,0,0,
+PNG,Papua New Guinea,Papua New Guinea,Afternoon,2,1,1,0,0.0
+PNG,Papua New Guinea,Papua New Guinea,Evening,3,4,4,0,0.0
+PNG,Papua New Guinea,Papua New Guinea,Night,4,2,2,0,0.0
+PAR,Paraguay,Paraguay,Morning,1,3,3,0,0.0
+PAR,Paraguay,Paraguay,Afternoon,2,0,0,0,
+PAR,Paraguay,Paraguay,Evening,3,6,6,0,0.0
+PAR,Paraguay,Paraguay,Night,4,1,1,0,0.0
+CHN,China,People's Republic of China,Morning,1,30,52,17,0.3269
+CHN,China,People's Republic of China,Afternoon,2,77,117,34,0.2906
+CHN,China,People's Republic of China,Evening,3,109,151,34,0.2252
+CHN,China,People's Republic of China,Night,4,16,20,6,0.3
+PER,Peru,Peru,Morning,1,8,13,0,0.0
+PER,Peru,Peru,Afternoon,2,7,7,1,0.1429
+PER,Peru,Peru,Evening,3,4,4,0,0.0
+PER,Peru,Peru,Night,4,2,3,0,0.0
+PHI,Philippines,Philippines,Morning,1,2,3,0,0.0
+PHI,Philippines,Philippines,Afternoon,2,4,4,2,0.5
+PHI,Philippines,Philippines,Evening,3,12,12,2,0.1667
+PHI,Philippines,Philippines,Night,4,2,2,0,0.0
+POL,Poland,Poland,Morning,1,16,26,0,0.0
+POL,Poland,Poland,Afternoon,2,43,58,6,0.1034
+POL,Poland,Poland,Evening,3,70,96,4,0.0417
+POL,Poland,Poland,Night,4,8,10,0,0.0
+POR,Portugal,Portugal,Morning,1,11,17,0,0.0
+POR,Portugal,Portugal,Afternoon,2,16,20,0,0.0
+POR,Portugal,Portugal,Evening,3,33,38,4,0.1053
+POR,Portugal,Portugal,Night,4,2,3,0,0.0
+PUR,Puerto Rico,Puerto Rico,Morning,1,4,4,0,0.0
+PUR,Puerto Rico,Puerto Rico,Afternoon,2,7,8,1,0.125
+PUR,Puerto Rico,Puerto Rico,Evening,3,18,18,1,0.0556
+PUR,Puerto Rico,Puerto Rico,Night,4,1,1,0,0.0
+QAT,Qatar,Qatar,Morning,1,1,1,0,0.0
+QAT,Qatar,Qatar,Afternoon,2,2,2,0,0.0
+QAT,Qatar,Qatar,Evening,3,6,8,1,0.125
+QAT,Qatar,Qatar,Night,4,1,1,0,0.0
+EOR,EOR,Refugee Olympic Team,Morning,1,5,5,0,0.0
+EOR,EOR,Refugee Olympic Team,Afternoon,2,6,6,0,0.0
+EOR,EOR,Refugee Olympic Team,Evening,3,26,26,0,0.0
+EOR,EOR,Refugee Olympic Team,Night,4,2,2,1,0.5
+KOR,Korea,Republic of Korea,Morning,1,16,27,6,0.2222
+KOR,Korea,Republic of Korea,Afternoon,2,34,48,11,0.2292
+KOR,Korea,Republic of Korea,Evening,3,45,53,14,0.2642
+KOR,Korea,Republic of Korea,Night,4,7,7,1,0.1429
+MDA,Republic of Moldova,Republic of Moldova,Morning,1,1,1,0,0.0
+MDA,Republic of Moldova,Republic of Moldova,Afternoon,2,11,12,1,0.0833
+MDA,Republic of Moldova,Republic of Moldova,Evening,3,15,15,3,0.2
+MDA,Republic of Moldova,Republic of Moldova,Night,4,0,0,0,
+ROU,Romania,Romania,Morning,1,10,11,4,0.3636
+ROU,Romania,Romania,Afternoon,2,20,26,2,0.0769
+ROU,Romania,Romania,Evening,3,23,25,2,0.08
+ROU,Romania,Romania,Night,4,2,2,1,0.5
+RWA,Rwanda,Rwanda,Morning,1,2,2,0,0.0
+RWA,Rwanda,Rwanda,Afternoon,2,3,3,0,0.0
+RWA,Rwanda,Rwanda,Evening,3,4,4,0,0.0
+RWA,Rwanda,Rwanda,Night,4,0,0,0,
+SKN,St Kitts and Nevis,Saint Kitts and Nevis,Morning,1,0,0,0,
+SKN,St Kitts and Nevis,Saint Kitts and Nevis,Afternoon,2,0,0,0,
+SKN,St Kitts and Nevis,Saint Kitts and Nevis,Evening,3,3,3,0,0.0
+SKN,St Kitts and Nevis,Saint Kitts and Nevis,Night,4,0,0,0,
+LCA,Saint Lucia,Saint Lucia,Morning,1,0,0,0,
+LCA,Saint Lucia,Saint Lucia,Afternoon,2,1,1,0,0.0
+LCA,Saint Lucia,Saint Lucia,Evening,3,3,3,2,0.6667
+LCA,Saint Lucia,Saint Lucia,Night,4,1,1,0,0.0
+SAM,Samoa,Samoa,Morning,1,2,2,0,0.0
+SAM,Samoa,Samoa,Afternoon,2,5,5,0,0.0
+SAM,Samoa,Samoa,Evening,3,4,4,0,0.0
+SAM,Samoa,Samoa,Night,4,2,2,0,0.0
+SMR,San Marino,San Marino,Morning,1,0,0,0,
+SMR,San Marino,San Marino,Afternoon,2,2,2,0,0.0
+SMR,San Marino,San Marino,Evening,3,3,3,0,0.0
+SMR,San Marino,San Marino,Night,4,0,0,0,
+STP,Sao Tome & Principe,Sao Tome and Principe,Morning,1,0,0,0,
+STP,Sao Tome & Principe,Sao Tome and Principe,Afternoon,2,1,1,0,0.0
+STP,Sao Tome & Principe,Sao Tome and Principe,Evening,3,2,2,0,0.0
+STP,Sao Tome & Principe,Sao Tome and Principe,Night,4,0,0,0,
+KSA,Saudi Arabia,Saudi Arabia,Morning,1,1,3,0,0.0
+KSA,Saudi Arabia,Saudi Arabia,Afternoon,2,1,1,0,0.0
+KSA,Saudi Arabia,Saudi Arabia,Evening,3,4,4,0,0.0
+KSA,Saudi Arabia,Saudi Arabia,Night,4,1,1,0,0.0
+SEN,Senegal,Senegal,Morning,1,0,0,0,
+SEN,Senegal,Senegal,Afternoon,2,2,2,0,0.0
+SEN,Senegal,Senegal,Evening,3,10,10,0,0.0
+SEN,Senegal,Senegal,Night,4,1,1,0,0.0
+SRB,Serbia,Serbia,Morning,1,6,6,1,0.1667
+SRB,Serbia,Serbia,Afternoon,2,13,15,2,0.1333
+SRB,Serbia,Serbia,Evening,3,27,28,2,0.0714
+SRB,Serbia,Serbia,Night,4,4,5,0,0.0
+SEY,Seychelles,Seychelles,Morning,1,0,0,0,
+SEY,Seychelles,Seychelles,Afternoon,2,0,0,0,
+SEY,Seychelles,Seychelles,Evening,3,3,3,0,0.0
+SEY,Seychelles,Seychelles,Night,4,0,0,0,
+SLE,Sierra Leone,Sierra Leone,Morning,1,0,0,0,
+SLE,Sierra Leone,Sierra Leone,Afternoon,2,0,0,0,
+SLE,Sierra Leone,Sierra Leone,Evening,3,4,4,0,0.0
+SLE,Sierra Leone,Sierra Leone,Night,4,0,0,0,
+SGP,Singapore,Singapore,Morning,1,5,5,0,0.0
+SGP,Singapore,Singapore,Afternoon,2,8,9,1,0.1111
+SGP,Singapore,Singapore,Evening,3,11,11,0,0.0
+SGP,Singapore,Singapore,Night,4,1,1,0,0.0
+SVK,Slovakia,Slovakia,Morning,1,6,7,0,0.0
+SVK,Slovakia,Slovakia,Afternoon,2,11,13,0,0.0
+SVK,Slovakia,Slovakia,Evening,3,13,14,1,0.0714
+SVK,Slovakia,Slovakia,Night,4,1,1,0,0.0
+SLO,Slovenia,Slovenia,Morning,1,5,9,0,0.0
+SLO,Slovenia,Slovenia,Afternoon,2,20,25,2,0.08
+SLO,Slovenia,Slovenia,Evening,3,24,25,1,0.04
+SLO,Slovenia,Slovenia,Night,4,0,0,0,
+SOL,Solomon Islands,Solomon Islands,Morning,1,0,0,0,
+SOL,Solomon Islands,Solomon Islands,Afternoon,2,0,0,0,
+SOL,Solomon Islands,Solomon Islands,Evening,3,2,2,0,0.0
+SOL,Solomon Islands,Solomon Islands,Night,4,0,0,0,
+SOM,Somalia,Somalia,Morning,1,0,0,0,
+SOM,Somalia,Somalia,Afternoon,2,0,0,0,
+SOM,Somalia,Somalia,Evening,3,1,1,0,0.0
+SOM,Somalia,Somalia,Night,4,0,0,0,
+RSA,South Africa,South Africa,Morning,1,10,16,0,0.0
+RSA,South Africa,South Africa,Afternoon,2,17,20,1,0.05
+RSA,South Africa,South Africa,Evening,3,38,49,5,0.102
+RSA,South Africa,South Africa,Night,4,3,4,0,0.0
+SSD,South Sudan,South Sudan,Morning,1,0,0,0,
+SSD,South Sudan,South Sudan,Afternoon,2,0,0,0,
+SSD,South Sudan,South Sudan,Evening,3,3,3,0,0.0
+SSD,South Sudan,South Sudan,Night,4,0,0,0,
+ESP,Spain,Spain,Morning,1,22,43,3,0.0698
+ESP,Spain,Spain,Afternoon,2,53,70,7,0.1
+ESP,Spain,Spain,Evening,3,73,90,5,0.0556
+ESP,Spain,Spain,Night,4,13,15,3,0.2
+SRI,Sri Lanka,Sri Lanka,Morning,1,0,0,0,
+SRI,Sri Lanka,Sri Lanka,Afternoon,2,1,1,0,0.0
+SRI,Sri Lanka,Sri Lanka,Evening,3,4,4,0,0.0
+SRI,Sri Lanka,Sri Lanka,Night,4,1,1,0,0.0
+VIN,StVincent&Grenadines,St Vincent and the Grenadines,Morning,1,0,0,0,
+VIN,StVincent&Grenadines,St Vincent and the Grenadines,Afternoon,2,0,0,0,
+VIN,StVincent&Grenadines,St Vincent and the Grenadines,Evening,3,4,4,0,0.0
+VIN,StVincent&Grenadines,St Vincent and the Grenadines,Night,4,0,0,0,
+SUD,Sudan,Sudan,Morning,1,2,2,0,0.0
+SUD,Sudan,Sudan,Afternoon,2,0,0,0,
+SUD,Sudan,Sudan,Evening,3,2,2,0,0.0
+SUD,Sudan,Sudan,Night,4,0,0,0,
+SUR,Suriname,Suriname,Morning,1,0,0,0,
+SUR,Suriname,Suriname,Afternoon,2,2,2,0,0.0
+SUR,Suriname,Suriname,Evening,3,3,3,0,0.0
+SUR,Suriname,Suriname,Night,4,1,1,0,0.0
+SWE,Sweden,Sweden,Morning,1,15,22,1,0.0455
+SWE,Sweden,Sweden,Afternoon,2,25,32,5,0.1562
+SWE,Sweden,Sweden,Evening,3,38,44,4,0.0909
+SWE,Sweden,Sweden,Night,4,4,4,1,0.25
+SUI,Switzerland,Switzerland,Morning,1,19,29,5,0.1724
+SUI,Switzerland,Switzerland,Afternoon,2,23,31,0,0.0
+SUI,Switzerland,Switzerland,Evening,3,42,54,2,0.037
+SUI,Switzerland,Switzerland,Night,4,3,4,1,0.25
+SYR,Syria,Syrian Arab Republic,Morning,1,1,1,0,0.0
+SYR,Syria,Syrian Arab Republic,Afternoon,2,0,0,0,
+SYR,Syria,Syrian Arab Republic,Evening,3,4,4,0,0.0
+SYR,Syria,Syrian Arab Republic,Night,4,0,0,0,
+TJK,Tajikistan,Tajikistan,Morning,1,0,0,0,
+TJK,Tajikistan,Tajikistan,Afternoon,2,0,0,0,
+TJK,Tajikistan,Tajikistan,Evening,3,12,12,2,0.1667
+TJK,Tajikistan,Tajikistan,Night,4,2,2,1,0.5
+THA,Thailand,Thailand,Morning,1,9,13,0,0.0
+THA,Thailand,Thailand,Afternoon,2,15,17,2,0.1176
+THA,Thailand,Thailand,Evening,3,14,14,3,0.2143
+THA,Thailand,Thailand,Night,4,8,8,1,0.125
+TOG,Togo,Togo,Morning,1,2,2,0,0.0
+TOG,Togo,Togo,Afternoon,2,0,0,0,
+TOG,Togo,Togo,Evening,3,3,3,0,0.0
+TOG,Togo,Togo,Night,4,0,0,0,
+TGA,Tonga,Tonga,Morning,1,0,0,0,
+TGA,Tonga,Tonga,Afternoon,2,0,0,0,
+TGA,Tonga,Tonga,Evening,3,3,3,0,0.0
+TGA,Tonga,Tonga,Night,4,1,1,0,0.0
+TTO,Trinidad and Tobago,Trinidad and Tobago,Morning,1,0,0,0,
+TTO,Trinidad and Tobago,Trinidad and Tobago,Afternoon,2,1,2,0,0.0
+TTO,Trinidad and Tobago,Trinidad and Tobago,Evening,3,10,12,0,0.0
+TTO,Trinidad and Tobago,Trinidad and Tobago,Night,4,1,1,0,0.0
+TUN,Tunisia,Tunisia,Morning,1,2,2,0,0.0
+TUN,Tunisia,Tunisia,Afternoon,2,6,6,0,0.0
+TUN,Tunisia,Tunisia,Evening,3,21,22,3,0.1364
+TUN,Tunisia,Tunisia,Night,4,0,0,0,
+TKM,Turkmenistan,Turkmenistan,Morning,1,1,1,0,0.0
+TKM,Turkmenistan,Turkmenistan,Afternoon,2,0,0,0,
+TKM,Turkmenistan,Turkmenistan,Evening,3,4,4,0,0.0
+TKM,Turkmenistan,Turkmenistan,Night,4,1,1,0,0.0
+TUV,Tuvalu,Tuvalu,Morning,1,0,0,0,
+TUV,Tuvalu,Tuvalu,Afternoon,2,0,0,0,
+TUV,Tuvalu,Tuvalu,Evening,3,2,2,0,0.0
+TUV,Tuvalu,Tuvalu,Night,4,0,0,0,
+TUR,Türkiye,Türkiye,Morning,1,13,17,1,0.0588
+TUR,Türkiye,Türkiye,Afternoon,2,19,23,0,0.0
+TUR,Türkiye,Türkiye,Evening,3,45,47,6,0.1277
+TUR,Türkiye,Türkiye,Night,4,6,6,1,0.1667
+UGA,Uganda,Uganda,Morning,1,4,8,0,0.0
+UGA,Uganda,Uganda,Afternoon,2,0,0,0,
+UGA,Uganda,Uganda,Evening,3,12,17,2,0.1176
+UGA,Uganda,Uganda,Night,4,0,0,0,
+UKR,Ukraine,Ukraine,Morning,1,15,20,2,0.1
+UKR,Ukraine,Ukraine,Afternoon,2,35,41,1,0.0244
+UKR,Ukraine,Ukraine,Evening,3,45,58,8,0.1379
+UKR,Ukraine,Ukraine,Night,4,2,2,1,0.5
+UAE,UA Emirates,United Arab Emirates,Morning,1,1,3,0,0.0
+UAE,UA Emirates,United Arab Emirates,Afternoon,2,2,2,0,0.0
+UAE,UA Emirates,United Arab Emirates,Evening,3,8,8,0,0.0
+UAE,UA Emirates,United Arab Emirates,Night,4,1,1,0,0.0
+TAN,Tanzania,United Republic of Tanzania,Morning,1,2,4,0,0.0
+TAN,Tanzania,United Republic of Tanzania,Afternoon,2,0,0,0,
+TAN,Tanzania,United Republic of Tanzania,Evening,3,2,2,0,0.0
+TAN,Tanzania,United Republic of Tanzania,Night,4,1,1,0,0.0
+USA,United States,United States of America,Morning,1,35,60,5,0.0833
+USA,United States,United States of America,Afternoon,2,73,114,29,0.2544
+USA,United States,United States of America,Evening,3,141,260,87,0.3346
+USA,United States,United States of America,Night,4,15,24,5,0.2083
+URU,Uruguay,Uruguay,Morning,1,2,2,0,0.0
+URU,Uruguay,Uruguay,Afternoon,2,3,3,0,0.0
+URU,Uruguay,Uruguay,Evening,3,7,7,0,0.0
+URU,Uruguay,Uruguay,Night,4,1,1,0,0.0
+UZB,Uzbekistan,Uzbekistan,Morning,1,5,5,1,0.2
+UZB,Uzbekistan,Uzbekistan,Afternoon,2,14,15,0,0.0
+UZB,Uzbekistan,Uzbekistan,Evening,3,37,37,9,0.2432
+UZB,Uzbekistan,Uzbekistan,Night,4,7,7,3,0.4286
+VAN,Vanuatu,Vanuatu,Morning,1,0,0,0,
+VAN,Vanuatu,Vanuatu,Afternoon,2,2,2,0,0.0
+VAN,Vanuatu,Vanuatu,Evening,3,3,3,0,0.0
+VAN,Vanuatu,Vanuatu,Night,4,1,1,0,0.0
+VEN,Venezuela,Venezuela,Morning,1,5,5,0,0.0
+VEN,Venezuela,Venezuela,Afternoon,2,3,3,0,0.0
+VEN,Venezuela,Venezuela,Evening,3,22,22,0,0.0
+VEN,Venezuela,Venezuela,Night,4,3,5,0,0.0
+VIE,Vietnam,Vietnam,Morning,1,4,4,0,0.0
+VIE,Vietnam,Vietnam,Afternoon,2,8,8,0,0.0
+VIE,Vietnam,Vietnam,Evening,3,5,5,0,0.0
+VIE,Vietnam,Vietnam,Night,4,2,2,0,0.0
+IVB,"Virgin Islands, B","Virgin Islands, British",Morning,1,0,0,0,
+IVB,"Virgin Islands, B","Virgin Islands, British",Afternoon,2,1,1,0,0.0
+IVB,"Virgin Islands, B","Virgin Islands, British",Evening,3,3,3,0,0.0
+IVB,"Virgin Islands, B","Virgin Islands, British",Night,4,0,0,0,
+ISV,"Virgin Islands, US","Virgin Islands, US",Morning,1,1,1,0,0.0
+ISV,"Virgin Islands, US","Virgin Islands, US",Afternoon,2,1,1,0,0.0
+ISV,"Virgin Islands, US","Virgin Islands, US",Evening,3,2,2,0,0.0
+ISV,"Virgin Islands, US","Virgin Islands, US",Night,4,1,1,0,0.0
+YEM,Yemen,Yemen,Morning,1,0,0,0,
+YEM,Yemen,Yemen,Afternoon,2,1,1,0,0.0
+YEM,Yemen,Yemen,Evening,3,3,3,0,0.0
+YEM,Yemen,Yemen,Night,4,0,0,0,
+ZAM,Zambia,Zambia,Morning,1,0,0,0,
+ZAM,Zambia,Zambia,Afternoon,2,0,0,0,
+ZAM,Zambia,Zambia,Evening,3,7,7,1,0.1429
+ZAM,Zambia,Zambia,Night,4,1,1,0,0.0
+ZIM,Zimbabwe,Zimbabwe,Morning,1,3,3,0,0.0
+ZIM,Zimbabwe,Zimbabwe,Afternoon,2,0,0,0,
+ZIM,Zimbabwe,Zimbabwe,Evening,3,3,4,0,0.0
+ZIM,Zimbabwe,Zimbabwe,Night,4,0,0,0,
