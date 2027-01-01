@@ -1,0 +1,122 @@
+{
+  "run_name": "entry-medal-hgb_schedule",
+  "group": "entry-medal-likelihood",
+  "project": "paris2024-member1-athletes",
+  "metrics": {
+    "roc_auc": 0.7480907614455659,
+    "pr_auc": 0.31690333922487973,
+    "log_loss": 0.3264223719358597,
+    "brier": 0.09658337401683585,
+    "baseline_roc_auc": 0.749190192780371,
+    "baseline_pr_auc": 0.31159375460366545,
+    "schedule_delta_pr_auc": 0.0053095846212142805,
+    "schedule_delta_roc_auc": -0.0010994313348051676,
+    "positive_rate": 0.12253521126760564,
+    "n_entries": 8520,
+    "n_events": 329
+  },
+  "config": {
+    "model": "hgb_schedule",
+    "feature_set": "baseline+schedule",
+    "cat_features": [
+      "participant_type",
+      "gender",
+      "discipline_name",
+      "time_band",
+      "medal_venue",
+      "venue_city"
+    ],
+    "num_features": [
+      "event_entries_n",
+      "country_entries_n",
+      "country_events_n",
+      "country_sports_n",
+      "country_team_entry_share",
+      "country_person_entries_n",
+      "country_team_entries_n",
+      "medal_hour",
+      "medal_day_index",
+      "event_start_day_index",
+      "n_sessions",
+      "n_competition_days",
+      "n_phases",
+      "event_span_days",
+      "max_gap_days",
+      "has_bronze_session",
+      "n_bronze_sessions",
+      "medal_duration_min"
+    ],
+    "seed": 42,
+    "cv": "StratifiedGroupKFold(5, event_key)"
+  },
+  "artifacts": [
+    {
+      "name": "schedule-medal-model",
+      "type": "model",
+      "paths": [
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\models\\schedule_medal_model.joblib",
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\models\\schedule_medal_model_metadata.json"
+      ]
+    },
+    {
+      "name": "schedule-medal-tables",
+      "type": "evaluation",
+      "paths": [
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\metrics\\medal_likelihood_model_comparison.csv",
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\metrics\\medal_likelihood_model_metrics.csv",
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\metrics\\medal_likelihood_feature_importance.csv",
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\metrics\\entry_medal_predictions.csv",
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\metrics\\entry_medal_features.csv"
+      ]
+    }
+  ],
+  "tables": {
+    "medal_likelihood_model_comparison": {
+      "rows": 4,
+      "columns": [
+        "model",
+        "feature_set",
+        "n_features",
+        "roc_auc",
+        "pr_auc",
+        "log_loss",
+        "brier",
+        "roc_auc_fold_mean",
+        "roc_auc_fold_std",
+        "pr_auc_fold_mean",
+        "pr_auc_fold_std",
+        "log_loss_fold_mean",
+        "log_loss_fold_std",
+        "brier_fold_mean",
+        "brier_fold_std"
+      ]
+    },
+    "medal_likelihood_model_metrics": {
+      "rows": 3,
+      "columns": [
+        "variant",
+        "model",
+        "n_entries",
+        "n_events",
+        "positive_rate",
+        "roc_auc",
+        "pr_auc",
+        "log_loss",
+        "brier",
+        "roc_auc_fold_mean",
+        "roc_auc_fold_std",
+        "pr_auc_fold_mean",
+        "pr_auc_fold_std"
+      ]
+    },
+    "medal_likelihood_feature_importance": {
+      "rows": 24,
+      "columns": [
+        "feature",
+        "group",
+        "roc_auc_decrease_mean",
+        "roc_auc_decrease_std"
+      ]
+    }
+  }
+}
