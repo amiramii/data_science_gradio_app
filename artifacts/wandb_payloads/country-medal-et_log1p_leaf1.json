@@ -1,0 +1,120 @@
+{
+  "run_name": "country-medal-et_log1p_leaf1",
+  "group": "country-medal-regression",
+  "project": "paris2024-member1-athletes",
+  "metrics": {
+    "model": "et_log1p_leaf1",
+    "n_countries": 206,
+    "n_features": 28,
+    "target_sum": 1043,
+    "zero_medal_countries": 114,
+    "cv_rmse_mean": 5.940084768135964,
+    "cv_rmse_std": 3.7492280897650128,
+    "cv_mae_mean": 2.265709770343166,
+    "cv_r2_mean": 0.7250680652296355,
+    "cv_spearman_mean": 0.8068563439566518,
+    "oof_rmse": 6.570154364735858,
+    "oof_mae": 2.1555820126198326,
+    "oof_r2": 0.7859328647905921,
+    "oof_spearman": 0.8132621757393194,
+    "interval_80_half_width": 2.2972756217504973,
+    "interval_90_half_width": 4.442026930460641,
+    "interval_80_oof_coverage": 0.8009708737864077,
+    "interval_90_oof_coverage": 0.8980582524271845
+  },
+  "config": {
+    "model": "et_log1p_leaf1",
+    "features": [
+      "athletes_n",
+      "athletes_female_share",
+      "athletes_mean_age",
+      "athletes_mean_height_cm",
+      "athletes_height_missing_share",
+      "athletes_under20_share",
+      "athletes_30plus_share",
+      "athletes_disciplines_n",
+      "entries_n",
+      "entries_person_n",
+      "entries_team_n",
+      "entries_team_share",
+      "entries_events_n",
+      "entries_sports_n",
+      "entries_women_share",
+      "entries_mixed_share",
+      "person_events_n",
+      "team_events_n",
+      "entries_per_athlete",
+      "entries_per_entered_event",
+      "teams_n",
+      "teams_mean_size",
+      "teams_mean_female_share",
+      "teams_mean_age",
+      "teams_mean_coaches",
+      "coaches_n",
+      "coaches_female_share",
+      "coaches_mean_age"
+    ],
+    "seed": 42,
+    "cv": "RepeatedKFold(5,3)"
+  },
+  "artifacts": [
+    {
+      "name": "country-medal-model",
+      "type": "model",
+      "paths": [
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\models\\country_medal_model.joblib",
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\models\\country_medal_model_metadata.json"
+      ]
+    },
+    {
+      "name": "country-medal-tables",
+      "type": "evaluation",
+      "paths": [
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\metrics\\country_medal_features.csv",
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\metrics\\country_medal_model_comparison.csv",
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\metrics\\country_medal_predictions.csv",
+        "C:\\Users\\boukh\\OneDrive\\Bureau\\ProjetSEDS\\data_science_gradio_app\\artifacts\\metrics\\country_medal_feature_importance.csv"
+      ]
+    }
+  ],
+  "tables": {
+    "country_medal_predictions": {
+      "rows": 206,
+      "columns": [
+        "country_code",
+        "country",
+        "country_long",
+        "target_total_medals",
+        "predicted_total_medals",
+        "oof_predicted_total_medals",
+        "abs_error_oof",
+        "interval_low_80",
+        "interval_high_80",
+        "interval_low_90",
+        "interval_high_90"
+      ]
+    },
+    "country_medal_model_comparison": {
+      "rows": 8,
+      "columns": [
+        "model",
+        "rmse_mean",
+        "rmse_std",
+        "mae_mean",
+        "mae_std",
+        "r2_mean",
+        "r2_std",
+        "spearman_mean",
+        "spearman_std"
+      ]
+    },
+    "country_medal_feature_importance": {
+      "rows": 28,
+      "columns": [
+        "feature",
+        "rmse_increase_mean",
+        "rmse_increase_std"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+participant_type,n_competition_days,entries,medal_entries,medal_rate
+Person,1,4311,260,0.0603
+Person,2,1936,317,0.1637
+Person,3,488,93,0.1906
+Person,4,284,55,0.1937
+Person,5,84,22,0.2619
+Person,6,95,13,0.1368
+Person,7,1,0,0.0
+Team,1,507,82,0.1617
+Team,2,304,84,0.2763
+Team,3,202,30,0.1485
+Team,4,90,13,0.1444
+Team,5,104,18,0.1731
+Team,6,73,32,0.4384
+Team,7,20,11,0.55
+Team,8,21,14,0.6667
