@@ -6,6 +6,7 @@ from common import *
 import gradio as gr, plotly.express as px
 import medals_tab
 import global_tab
+import predict_tab
 
 read=lambda p:pd.read_csv(p,low_memory=False)
 A=read(CLEAN/'athletes_cleaned.csv'); T=read(CLEAN/'teams_cleaned.csv')
@@ -83,7 +84,8 @@ with gr.Blocks(title='Paris 2024: athletes and teams') as demo:
             io=([gr.State(tag),grp,ctry],[a1,a2,summary,rows]); grp.change(clusters,*io); ctry.change(clusters,*io); demo.load(clusters,*io)
     with gr.Tab('Global analysis'):
         global_tab.build()
-    
+    with gr.Tab('Medal prediction'):
+        predict_tab.build()
     with gr.Tab('Medals'):
         medals_tab.build()
     with gr.Tab('Models explained'):
